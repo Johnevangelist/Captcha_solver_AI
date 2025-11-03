@@ -1,0 +1,31 @@
+
+<!doctype html>
+<title>DEMO — Registration</title>
+<h1>DEMO AUTH — Registration (Local)</h1>
+<p><strong>Note:</strong> This page is a local synthetic demo. Not a real site.</p>
+
+<form method="post" action="/en/register/business-info">
+  <label>Email: <input name="email" type="email" required value="demo@example.com"/></label><br/><br/>
+  <label>Demo captcha frequency:
+    <select name="captcha">
+      <option value="sometimes">Sometimes (mix registered & captcha)</option>
+      <option value="always">Always show captcha for non-registered</option>
+      <option value="never">Never show captcha</option>
+    </select>
+  </label><br/><br/>
+  <button type="submit">Check email</button>
+</form>
+
+<hr/>
+<p>Registered demo accounts (these will return "This account already exists"):</p>
+<ul>
+
+  <li>registered1@example.com</li>
+
+  <li>registered2@example.com</li>
+
+  <li>registered3@example.com</li>
+
+  <li>snelderroland@gmail.com</li>
+
+</ul>
